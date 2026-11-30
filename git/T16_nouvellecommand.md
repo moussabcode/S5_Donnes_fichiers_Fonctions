@@ -5,7 +5,7 @@
 
 =========vous montre exactement quelles lignes ont été ajoutées ou supprimées========
 
-            ********** git dif **********
+            ********** git diff **********
 
 =========commit professionnel==========
 
